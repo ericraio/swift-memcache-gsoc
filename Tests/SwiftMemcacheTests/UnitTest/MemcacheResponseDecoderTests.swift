@@ -44,6 +44,8 @@ final class MemcacheResponseDecoderTests: XCTestCase {
             returnCode = 0x5641
         case .EN:
             returnCode = 0x454E
+        case .MN:
+            returnCode = 0x4D4E
         }
 
         buffer.writeInteger(returnCode)
